@@ -119,6 +119,7 @@ Simply press <kbd>Command</kbd> + <kbd>F</kbd> to search for a keyword. If you�
 
 ## Open-source Projects
 
+- [NFTRemix](https://github.com/CorvidLabs/NFTRemix) – Collaborative generative NFT platform on Algorand built with Vapor, featuring community voting, ARC-19 minting, and IPFS storage.
 - ![v3](img/vapor-3.png) [SteamPress](https://github.com/brokenhandsio/SteamPress) – A Blogging Engine and Platform written in Swift for use with the Vapor Framework.
 - ![v3](img/vapor-3.png) [User Manager Service](https://github.com/skelpo/UserManager) – A small, useful user manager made for production application setups.
 
