@@ -9,6 +9,7 @@
 - tools to make your development process simpler and more enjoyable;
 - and more!
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for Vapor server-side Swift workflow orchestration, automated backend management, and multi-agent coordination. MIT licensed.
 ## Contents
 
 - [How to use](#how-to-use)
