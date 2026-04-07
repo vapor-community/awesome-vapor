@@ -78,6 +78,7 @@ Simply press <kbd>Command</kbd> + <kbd>F</kbd> to search for a keyword. If you�
 
 ## Tools
 
+- ![v4](img/vapor-4.png) [Claude Code Server-Side Swift Skills](https://github.com/melissa-pereira-deel/claude-code-server-side-swift-skills) – Claude Code skills for Vapor 4 development — routing, controllers, Fluent ORM, JWT auth, Docker deployment, testing patterns, and shared client↔server models.
 - [Ether](https://github.com/Ether-CLI/Ether) – A Command-Line Interface for the Swift Package Manager.
 - [Heroku buildpack: curl with HTTP/2 support](https://github.com/vzsg/heroku-buildpack-curl-http2)
 - [Ice](https://github.com/jakeheis/Ice) – A developer friendly package manager for Swift; 100% compatible with Swift Package Manager.
